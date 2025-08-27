@@ -1,0 +1,139 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penjualan flat shoes</title>
+    <style>
+        /* Reset dasar untuk memastikan tampilan yang konsisten */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        section.produk {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px;
+            flex-wrap: wrap;
+        }
+
+        .produk-item {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 250px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .produk-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .produk-item h3 {
+            font-size: 20px;
+            margin: 10px 0;
+        }
+
+        .produk-item p {
+            font-size: 18px;
+            color: #e74c3c;
+        }
+
+        .produk-item button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .produk-item button:hover {
+            background-color: #2ecc71;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Toko flat shoes</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Produk</a></li>
+                <li><a href="#">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="produk">
+        <center><h2>flat shoes Terbaru</h2></center>
+        <div class="produk-item">
+            <img src="gambar1.JPEG" alt="Sepatu 1">
+            <h3>Clavio</h3>
+            <p>Harga: Rp 100.000,00</p>
+            <button>Beli Sekarang</button>
+        </div>
+        
+        <div class="produk-item">
+            <img src="gambar2.JPEG" alt="Sepatu 2">
+            <h3>Zalova</h3>
+            <p>Harga: Rp.99.000,00</p>
+            <button>Beli Sekarang</button>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2024 Toko flat shoes | Semua Hak Dilindungi</p>
+    </footer>
+</body>
+</html>
